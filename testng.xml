@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Login Page Automation Suite">
+    
+    <test name="Basic Login Tests">
+        <description>Basic login page functionality tests</description>
+        <classes>
+            <class name="com.janitri.automation.LoginPageTest"/>
+        </classes>
+    </test>
+    
+    <test name="Enhanced Login Tests">
+        <description>Advanced login page testing with data providers</description>
+        <classes>
+            <class name="com.janitri.automation.EnhancedLoginPageTest"/>
+        </classes>
+    </test>
+    
+    <test name="All Tests">
+        <description>Complete test suite execution</description>
+        <classes>
+            <class name="com.janitri.automation.LoginPageTest"/>
+            <class name="com.janitri.automation.EnhancedLoginPageTest"/>
+        </classes>
+    </test>
+    
+</suite>
